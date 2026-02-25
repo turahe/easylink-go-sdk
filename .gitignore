@@ -1,0 +1,51 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output
+/bin/
+/out/
+/dist/
+/build/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency and vendor
+/vendor/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment and secrets (do not commit credentials)
+.env
+.env.local
+.env.*.local
+*.pem
+!**/testdata/*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.log
