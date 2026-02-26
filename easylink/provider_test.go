@@ -7,7 +7,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/easylink/easylink-go/provider"
+	"github.com/turahe/easylink-go-sdk/provider"
 )
 
 func TestEasyLinkTransferProvider_VerifyAccount_NilRequest(t *testing.T) {

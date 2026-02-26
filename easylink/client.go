@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/easylink/easylink-go/easylink/types"
+	"github.com/turahe/easylink-go-sdk/easylink/types"
 )
 
 // TokenProvider returns a valid access token for API calls. Implementations should cache and refresh.

@@ -3,7 +3,7 @@ package data
 import (
 	"context"
 
-	"github.com/easylink/easylink-go/easylink/types"
+	"github.com/turahe/easylink-go-sdk/easylink/types"
 )
 
 // DataService provides supported bank and institution codes.

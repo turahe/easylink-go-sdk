@@ -3,8 +3,8 @@ package transfer
 import (
 	"context"
 
-	"github.com/easylink/easylink-go/easylink"
-	"github.com/easylink/easylink-go/easylink/types"
+	"github.com/turahe/easylink-go-sdk/easylink"
+	"github.com/turahe/easylink-go-sdk/easylink/types"
 )
 
 type transferService struct {

@@ -4,8 +4,8 @@ import (
 	"context"
 	"strconv"
 
-	"github.com/easylink/easylink-go/easylink/types"
-	"github.com/easylink/easylink-go/provider"
+	"github.com/turahe/easylink-go-sdk/easylink/types"
+	"github.com/turahe/easylink-go-sdk/provider"
 )
 
 // EasyLinkTransferProvider adapts *Client to provider.TransferProvider.

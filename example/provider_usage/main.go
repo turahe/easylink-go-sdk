@@ -8,9 +8,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/easylink/easylink-go/easylink"
-	"github.com/easylink/easylink-go/provider"
 	"github.com/joho/godotenv"
+	"github.com/turahe/easylink-go-sdk/easylink"
+	"github.com/turahe/easylink-go-sdk/provider"
 )
 
 func main() {

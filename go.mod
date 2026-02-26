@@ -1,4 +1,4 @@
-module github.com/easylink/easylink-go
+module github.com/turahe/easylink-go-sdk
 
 go 1.22
 

@@ -8,11 +8,11 @@ import (
 	"os"
 	"time"
 
-	"github.com/easylink/easylink-go/easylink"
-	"github.com/easylink/easylink-go/easylink/finance"
-	"github.com/easylink/easylink-go/easylink/transfer"
-	"github.com/easylink/easylink-go/easylink/types"
 	"github.com/joho/godotenv"
+	"github.com/turahe/easylink-go-sdk/easylink"
+	"github.com/turahe/easylink-go-sdk/easylink/finance"
+	"github.com/turahe/easylink-go-sdk/easylink/transfer"
+	"github.com/turahe/easylink-go-sdk/easylink/types"
 )
 
 func main() {
